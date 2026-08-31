@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { Phone, Mail, MapPin, Clock, Stethoscope, Activity, Heart, Users, Calendar, User, Award, Instagram, Facebook, Linkedin, MessageCircle } from 'lucide-react'
+import { Phone, Mail, MapPin, Clock, Stethoscope, Activity, Heart, Users, Calendar, Award, Instagram, Facebook, Linkedin, MessageCircle } from 'lucide-react'
 
 function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -184,8 +184,12 @@ Condition: ${appointmentData.condition}`
           <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center">
             <div className="flex justify-center">
               <div className="relative">
-                <div className="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 bg-gradient-to-br from-spine-teal to-spine-teal-dark rounded-full flex items-center justify-center shadow-2xl">
-                  <User size={96} className="text-spine-tan" />
+                <div className="w-48 h-48 md:w-64 md:h-64 lg:w-80 lg:h-80 bg-gradient-to-br from-spine-teal to-spine-teal-dark rounded-full flex items-center justify-center shadow-2xl overflow-hidden">
+                  <img 
+                    src="/doctor-photo.jpg" 
+                    alt="Dr. Vasu Jindal" 
+                    className="w-full h-full object-cover"
+                  />
                 </div>
                 <div className="absolute -bottom-2 md:-bottom-4 -right-2 md:-right-4 bg-spine-tan text-spine-teal-dark px-4 py-2 md:px-6 md:py-3 rounded-full shadow-lg">
                   <span className="font-semibold text-sm md:text-base">Spine Surgeon</span>
