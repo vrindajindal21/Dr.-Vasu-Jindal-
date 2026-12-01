@@ -43,7 +43,7 @@ Service: ${appointmentData.service}
 Condition: ${appointmentData.condition}`
 
     // Open WhatsApp with pre-filled message
-    const whatsappNumber = '919167761851'
+    const whatsappNumber = '917906561851'
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
     window.open(whatsappUrl, '_blank')
 
@@ -253,7 +253,7 @@ Condition: ${appointmentData.condition}`
                     <span className="font-medium">LinkedIn</span>
                   </a>
                   <a
-                    href="https://wa.me/919167761851"
+                    href="https://wa.me/917906561851"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center space-x-2 bg-green-500 text-white px-3 py-2 md:px-4 md:py-2 rounded-lg hover:opacity-90 transition text-xs md:text-sm"
@@ -512,14 +512,14 @@ Condition: ${appointmentData.condition}`
                 <div className="flex items-start space-x-2 md:space-x-3 lg:space-x-4 p-3 md:p-4 bg-spine-tan-light rounded-xl">
                   <MapPin size={20} className="text-spine-teal mt-1 flex-shrink-0" />
                   <div>
-                    <p className="font-bold text-gray-800 text-sm md:text-base lg:text-lg">Jindal Spine Clinic</p>
-                    <p className="text-gray-600 text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Old Vardhman Street</p>
-                    <p className="text-gray-600 text-xs md:text-sm lg:text-base">Muzaffarnagar, Uttar Pradesh, India</p>
+                    <p className="font-bold text-gray-800 text-sm md:text-base lg:text-lg">Jindal Spine Clinic : Dr. Vasu Jindal</p>
+                    <p className="text-gray-600 text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Old, Vardhman Hospital Street</p>
+                    <p className="text-gray-600 text-xs md:text-sm lg:text-base">Muzaffarnagar, Uttar Pradesh 251001</p>
                   </div>
                 </div>
                 <div className="flex items-center space-x-2 md:space-x-3 lg:space-x-4 p-3 md:p-4 bg-spine-tan-light rounded-xl">
                   <Phone size={20} className="text-spine-teal flex-shrink-0" />
-                  <span className="text-gray-800 font-medium text-xs md:text-sm lg:text-base">+91 91677 61851</span>
+                  <span className="text-gray-800 font-medium text-xs md:text-sm lg:text-base">+91 79065 61851</span>
                 </div>
                 <div className="flex items-start space-x-2 md:space-x-3 lg:space-x-4 p-3 md:p-4 bg-spine-tan-light rounded-xl">
                   <Clock size={20} className="text-spine-teal mt-1 flex-shrink-0" />
@@ -531,7 +531,7 @@ Condition: ${appointmentData.condition}`
               </div>
               <div className="mt-4 md:mt-6 lg:mt-8">
                 <a
-                  href="https://maps.google.com/?q=36-A+Mahavir+Chowk+Old+Vardhman+Street+Muzaffarnagar+Uttar+Pradesh+India"
+                  href="https://maps.google.com/?q=Jindal+Spine+Clinic+Dr.+Vasu+Jindal,+36-A+Mahavir+Chowk,+Old,+Vardhman+Hospital+Street,+Muzaffarnagar,+Uttar+Pradesh+251001"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center space-x-2 bg-gradient-to-r from-spine-teal to-spine-teal-dark text-white px-5 py-3 md:px-6 md:py-3 lg:px-8 lg:py-4 rounded-xl font-bold text-sm md:text-base lg:text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 w-full justify-center min-h-[48px]"
@@ -551,7 +551,7 @@ Condition: ${appointmentData.condition}`
                 <p className="text-spine-tan-light text-center mb-3 md:mb-4 lg:mb-6 text-xs md:text-sm lg:text-base">Click "Get Directions" to navigate to our clinic</p>
                 <div className="flex items-center space-x-2 bg-white/10 px-3 py-2 md:px-4 md:py-2 rounded-full backdrop-blur-sm">
                   <span className="text-lg md:text-xl lg:text-2xl">📍</span>
-                  <span className="font-medium text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Muzaffarnagar</span>
+                  <span className="font-medium text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Muzaffarnagar 251001</span>
                 </div>
               </div>
             </div>
@@ -569,11 +569,11 @@ Condition: ${appointmentData.condition}`
               <div className="space-y-2 md:space-y-3 lg:space-y-4">
                 <div className="flex items-center space-x-2 md:space-x-3 lg:space-x-4">
                   <Phone size={20} className="text-spine-tan flex-shrink-0" />
-                  <span className="text-xs md:text-sm lg:text-base">+91 91677 61851</span>
+                  <span className="text-xs md:text-sm lg:text-base">+91 79065 61851</span>
                 </div>
                 <div className="flex items-center space-x-2 md:space-x-3 lg:space-x-4">
                   <MapPin size={20} className="text-spine-tan flex-shrink-0" />
-                  <span className="text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Old Vardhman Street, Muzaffarnagar</span>
+                  <span className="text-xs md:text-sm lg:text-base">36-A Mahavir Chowk, Old, Vardhman Hospital Street, Muzaffarnagar, Uttar Pradesh 251001</span>
                 </div>
                 <div className="flex items-center space-x-2 md:space-x-3 lg:space-x-4">
                   <Clock size={20} className="text-spine-tan flex-shrink-0" />
@@ -647,7 +647,7 @@ Condition: ${appointmentData.condition}`
               <Linkedin size={20} />
             </a>
             <a
-              href="https://wa.me/919167761851"
+              href="https://wa.me/917906561851"
               target="_blank"
               rel="noopener noreferrer"
               className="text-spine-tan-light hover:text-white transition"
@@ -661,7 +661,7 @@ Condition: ${appointmentData.condition}`
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://wa.me/919167761851?text=Hello%20Dr.%20Jindal,%20I%20would%20like%20to%20book%20an%20appointment"
+        href="https://wa.me/917906561851?text=Hello%20Dr.%20Jindal,%20I%20would%20like%20to%20book%20an%20appointment"
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-4 md:bottom-6 right-4 md:right-6 bg-green-500 text-white p-3 md:p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50"
